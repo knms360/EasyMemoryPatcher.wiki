@@ -1,0 +1,7 @@
+### AoBScan
+    AoBScan [search bytes(00 ??...)]
+ex:
+
+    AoBScan "?? ?? ?? ?5 ?? ?? 5? 00 ?? A9 C3 3B ?? 00 50 00" /pname...
+### AoBRangeScan
+Currently unavailable.
